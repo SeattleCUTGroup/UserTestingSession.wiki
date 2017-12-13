@@ -4,7 +4,9 @@ Still to add:
 - Equipment (available, where to obtain, how to check out / in)
 - Payment
 - Recruiting / Sampling
-- Informed Consent / Participant privacy
+- Testing (how to choose relevant tests, how to develop scripts, how to develop and present metrics)
+- Stakeholder engagement (how to interview a stakeholder, how to manage expectations, etc.)
+- Informed Consent / Participant privacy 
 
 
 
