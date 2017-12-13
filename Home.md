@@ -1,3 +1,2 @@
-wiki links: 
+Info about conducting CUT group sessions
 
-- Project Reports
