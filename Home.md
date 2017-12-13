@@ -7,6 +7,7 @@ Still to add:
 - Testing (how to choose relevant tests, how to develop scripts, how to develop and present metrics)
 - Stakeholder engagement (how to interview a stakeholder, how to manage expectations, etc.)
 - Informed Consent / Participant privacy 
+- Archiving data / materials (what, where, and when)
 
 
 
